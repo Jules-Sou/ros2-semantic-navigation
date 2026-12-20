@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<!-- DEV-03 : armoire statique avec portes et poignées. -->
+<sdf version="1.6">
+  <model name="cabinet">
+    <static>true</static>
+    <link name="body">
+      <collision name="corps_collision">
+        <pose>0 0.025 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.0 0.45 1.8</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="corps_visual">
+        <pose>0 0.025 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.0 0.45 1.8</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.65 0.65 0.70 1</ambient>
+          <diffuse>0.65 0.65 0.70 1</diffuse>
+        </material>
+      </visual>
+      <collision name="porte_gauche_collision">
+        <pose>-0.25 -0.225 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.49 0.05 1.76</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="porte_gauche_visual">
+        <pose>-0.25 -0.225 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.49 0.05 1.76</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.65 0.65 0.70 1</ambient>
+          <diffuse>0.65 0.65 0.70 1</diffuse>
+        </material>
+      </visual>
+      <collision name="porte_droite_collision">
+        <pose>0.25 -0.225 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.49 0.05 1.76</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="porte_droite_visual">
+        <pose>0.25 -0.225 0.9 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.49 0.05 1.76</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.65 0.65 0.70 1</ambient>
+          <diffuse>0.65 0.65 0.70 1</diffuse>
+        </material>
+      </visual>
+      <collision name="poignee_gauche_collision">
+        <pose>-0.05 -0.26 0.95 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025 0.02 0.15</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="poignee_gauche_visual">
+        <pose>-0.05 -0.26 0.95 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025 0.02 0.15</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.15 0.15 0.15 1</ambient>
+          <diffuse>0.15 0.15 0.15 1</diffuse>
+        </material>
+      </visual>
+      <collision name="poignee_droite_collision">
+        <pose>0.05 -0.26 0.95 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025 0.02 0.15</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="poignee_droite_visual">
+        <pose>0.05 -0.26 0.95 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.025 0.02 0.15</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.15 0.15 0.15 1</ambient>
+          <diffuse>0.15 0.15 0.15 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

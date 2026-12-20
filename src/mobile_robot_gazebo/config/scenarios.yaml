@@ -1,0 +1,83 @@
+scenarios:
+  SCN-DYN-01:
+    description: Traversée latérale d'un obstacle cylindrique
+    environment:
+      world: indoor_experimental.world
+    obstacles:
+    - name: dynamic_cylinder_01
+      category: dynamic
+      geometry: cylinder
+      initial_pose:
+        x: -0.5
+        y: -4.0
+        z: 0.5
+      trajectory:
+        type: triangular
+        axis: x
+        x_min: -0.5
+        x_max: 0.5
+        speed: 0.2
+        update_rate: 20.0
+    controller:
+      node: dynamic_obstacles_node
+      start_service: /dynamic_obstacles/start
+      reset_service: /dynamic_obstacles/reset
+    evaluation:
+      navigation_levels:
+      - N1
+      - N2
+      - N3
+      repeatable: true
+      repetitions: 10
+  SCN-DYN-02:
+    description: Traversée d'un personnage animé
+    environment:
+      world: indoor_experimental.world
+    obstacles:
+    - name: human_actor_01
+      category: dynamic
+      geometry: animated_actor
+      initial_pose:
+        x: -1.0
+        y: -2.0
+        z: 0.0
+      trajectory:
+        type: scripted
+        duration: 10.0
+    controller:
+      node: human_actor_controller
+      start_service: /human_actor/start
+      reset_service: /human_actor/reset
+      status_service: /human_actor/status
+    evaluation:
+      navigation_levels:
+      - N1
+      - N2
+      - N3
+      repeatable: true
+      repetitions: 10
+  SCN-DYN-03:
+    description: Déplacement simultané du cylindre et du personnage
+    environment:
+      world: indoor_experimental.world
+    obstacles:
+    - name: dynamic_cylinder_01
+      category: dynamic
+    - name: human_actor_01
+      category: dynamic
+    controllers:
+    - node: dynamic_obstacles_node
+      start_service: /dynamic_obstacles/start
+      reset_service: /dynamic_obstacles/reset
+      status_service: /dynamic_obstacles/status
+    - node: human_actor_controller
+      start_service: /human_actor/start
+      reset_service: /human_actor/reset
+      status_service: /human_actor/status
+    evaluation:
+      navigation_levels:
+      - N1
+      - N2
+      - N3
+      repeatable: true
+      repetitions: 10

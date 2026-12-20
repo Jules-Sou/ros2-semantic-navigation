@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<!-- DEV-03 : mobilier statique avec géométries visuelles et collisions détaillées. -->
+<sdf version="1.6">
+  <model name="table">
+    <static>true</static>
+    <link name="body">
+      <collision name="plateau_collision">
+        <pose>0 0 0.71 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 0.7 0.08</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="plateau_visual">
+        <pose>0 0 0.71 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>1.2 0.7 0.08</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.55 0.35 0.20 1</ambient>
+          <diffuse>0.55 0.35 0.20 1</diffuse>
+        </material>
+      </visual>
+      <collision name="pied_1_collision">
+        <pose>-0.52 -0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="pied_1_visual">
+        <pose>-0.52 -0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.55 0.35 0.20 1</ambient>
+          <diffuse>0.55 0.35 0.20 1</diffuse>
+        </material>
+      </visual>
+      <collision name="pied_2_collision">
+        <pose>-0.52 0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="pied_2_visual">
+        <pose>-0.52 0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.55 0.35 0.20 1</ambient>
+          <diffuse>0.55 0.35 0.20 1</diffuse>
+        </material>
+      </visual>
+      <collision name="pied_3_collision">
+        <pose>0.52 -0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="pied_3_visual">
+        <pose>0.52 -0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.55 0.35 0.20 1</ambient>
+          <diffuse>0.55 0.35 0.20 1</diffuse>
+        </material>
+      </visual>
+      <collision name="pied_4_collision">
+        <pose>0.52 0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="pied_4_visual">
+        <pose>0.52 0.27 0.335 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>0.07 0.07 0.67</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.55 0.35 0.20 1</ambient>
+          <diffuse>0.55 0.35 0.20 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

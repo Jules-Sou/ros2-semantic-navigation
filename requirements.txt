@@ -1,0 +1,8 @@
+# Semantic perception dependencies
+# Python 3.10 - ROS 2 Humble - Ubuntu 22.04
+
+ultralytics==8.4.215
+torch==2.14.1
+torchvision==0.29.2
+numpy==1.26.4
+opencv-python==4.8.1.78

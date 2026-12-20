@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<!-- Monde intérieur initial pour la simulation du robot mobile. -->
+
+<sdf version="1.6">
+  <world name="indoor_world">
+
+    <!-- Paramètres de la physique. -->
+    <physics name="default_physics" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+    <!-- Gravité terrestre. -->
+    <gravity>0 0 -9.81</gravity>
+
+    <!-- Éclairage général du monde. -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- Sol de la simulation. -->
+    <model name="ground_plane">
+      <static>true</static>
+
+      <link name="ground_link">
+        <collision name="ground_collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+        </collision>
+
+        <visual name="ground_visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>20 20</size>
+            </plane>
+          </geometry>
+
+          <material>
+            <ambient>0.7 0.7 0.7 1</ambient>
+            <diffuse>0.7 0.7 0.7 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

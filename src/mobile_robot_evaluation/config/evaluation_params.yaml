@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    use_sim_time: false
+    run_id: "test_001"
+    navigation_level: "N1"
+    scenario: "S1"
+    repetition: 1
+
+data_logger_node:
+  ros__parameters:
+    sampling_rate: 10.0
+
+mission_manager_node:
+  ros__parameters:
+    actor_start_service: "/human_actor/start"
+    actor_reset_service: "/human_actor/reset"
+    mission_timeout: 600.0

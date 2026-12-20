@@ -1,0 +1,58 @@
+# ROS 2 generated directories
+/build/
+/install/
+/log/
+
+# Python virtual environments
+/.venv_yolo/
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Pretrained neural network weights
+*.pt
+*.onnx
+*.engine
+
+# ROS bags and databases
+*.db3
+*.mcap
+*.bag
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.swp
+*~
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Experimental results
+# Selected results will be included later
+/resultats/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Development backups
+*.before_*
+*.backup
+*.backup_*
+*.old
+*.orig
+*.save
