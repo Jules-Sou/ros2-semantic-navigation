@@ -2,6 +2,8 @@
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-Humble-blue) ![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-orange) ![Python](https://img.shields.io/badge/Python-3.10-blue) ![Gazebo](https://img.shields.io/badge/Gazebo-Classic%2011-orange) ![YOLO](https://img.shields.io/badge/YOLO-v8-green)
 
+![License](https://img.shields.io/badge/License-AGPL--3.0-blue)
+
 ## Project overview
 
 Developed as part of a Master's thesis in Robotics and Artificial Intelligence, this project investigates autonomous mobile robot navigation in simulated indoor environments through the progressive integration of geometric, multimodal and semantic perception. A custom differential-drive robot is implemented using a modular ROS 2 architecture.
@@ -161,6 +163,17 @@ Run these modes separately. The demonstration video was recorded using a smartph
 - Semantic adaptation does not eliminate all collision risks.
 
 Future work includes physical robot deployment, improved dynamic obstacle interaction and computational optimization.
+
+## License
+
+The integrated software project is licensed under
+[AGPL-3.0](LICENSE).
+
+Existing Apache-2.0 license notices in the ROS 2
+packages are retained.
+
+See [Third-Party Notices](THIRD_PARTY_NOTICES.md)
+for information about external dependencies.
 
 ## Author
 
